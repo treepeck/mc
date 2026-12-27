@@ -5,3 +5,5 @@ lt=InsertChar:60;InsertChar:62;Left:-1;
 lbrace=InsertChar:123;InsertChar:125;Left:-1;
 lparenthesis=InsertChar:40;InsertChar:41;Left:-1;
 lbracket=InsertChar:91;InsertChar:93;Left:-1;
+quota=InsertChar:34;InsertChar:34;Left:-1;
+apostrophe=InsertChar:39;InsertChar:39;Left:-1;
